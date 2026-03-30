@@ -1,0 +1,7 @@
+{
+  "prompt": "A pair of human lungs, anatomically recognizable in silhouette, rendered entirely as dense Amazon rainforest canopy seen from directly above — a satellite-view texture of dark emerald, deep jade, thousands of tree crowns pressing together like cells under a microscope. Centered on a near-black background. In the lower third of the right lobe, an irregular organic wound: approximately one-fifth of that lobe has become cracked, desiccated earth — ashen grey-brown, fissured like dry clay, no vegetation, no life. The boundary between living forest and dead earth is sharp and brutal, not gradual. A faint amber ember-glow traces the wound's edge like slow fire. Thin wisps of pale smoke rise from the dead zone. No text. No labels. No chart elements. No axes. No legend. No infographic. Single frame. Cinematic, a single pale shaft of light from above falls on the surviving green. Photorealistic, hyperdetailed. Color palette: deep jungle green, near-black, ash grey, faint amber at the wound edge. Portrait orientation, magazine cover composition. --ar 3:4 --v 6.1 --style raw --q 2",
+  "model": "Google Gemini 3 Pro (Imagen 3)",
+  "dataset_name": "Global Forest Watch — Hansen/UMD/Google/USGS/NASA Tropical Forest Loss (2023)",
+  "dataset_url": "https://www.globalforestwatch.org/dashboards/global/",
+  "insight": "The Amazon rainforest has lost approximately 17% of its original forest cover, approaching the 20-25% tipping point beyond which scientists warn the biome could irreversibly collapse into savanna."
+}
